@@ -1,8 +1,8 @@
 {
   "releases": [
     {
-      "id": "1.19.0",
-      "minVersionCode": 167,
+      "id": "1.20.0",
+      "minVersionCode": 168,
       "hints": [
         {
           "lottie": "share_as_image.json",
