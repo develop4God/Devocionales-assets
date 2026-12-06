@@ -1,0 +1,12 @@
+{
+  "releases": [
+    {
+      "id": "1.19.0",
+      "minVersionCode": 167,
+      "hints": [
+        { "lottie": "share_as_image.json", "captionKey": "devotionals.share_devotional" },
+        { "lottie": "search_all_tabs.json", "captionKey": "prayer.search_hint" }
+      ]
+    }
+  ]
+}
